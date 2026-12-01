@@ -18,6 +18,7 @@
     "schedule:weekends",
     "github>aquaproj/aqua-renovate-config#2.10.0"
   ],
+  "minimumReleaseAgePackageManagerSync": true,
   "rebaseWhen": "conflicted",
   "labels": ["dependencies"],
   "packageRules": [
